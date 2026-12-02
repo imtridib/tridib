@@ -1,3 +1,4 @@
+
 import type { Project } from "../types";
 import { withTimeline } from "../lib/projectDates";
 
@@ -87,14 +88,12 @@ const movieRecMedia = [
     caption:
       "Model inference retrieving top 5 visually matched recommendations",
   },
-
   {
     type: "image",
     src: "images/projects/Sample_Demo2.png",
     alt: "Good Will Hunting movie recommendations",
     caption: "Will Hunting similarity recommendations",
   },
-
   {
     type: "image",
     src: "images/projects/Sample_Demo3.png",
@@ -109,9 +108,38 @@ const movieRecMedia = [
   },
 ] as const;
 
-const TEXT =
-  "A short description of the project: what problem it solves, the stack you used and what you learned building it.";
-const SUMMARY = "One or two lines that appear on the small grid card.";
+const networkMedia = [
+  {
+    type: "image",
+    src: "images/projects/network-topology.png",
+    alt: "Complete seven-campus university network architecture designed in Cisco Packet Tracer",
+    caption: "Complete Network Architecture",
+  },
+  {
+    type: "image",
+    src: "images/projects/dns-configuration.png",
+    alt: "DNS server configuration for the university domain",
+    caption: "DNS Server Configuration",
+  },
+  {
+    type: "image",
+    src: "images/projects/dhcp-configuration.png",
+    alt: "Centralized DHCP server configuration",
+    caption: "Centralized DHCP Configuration",
+  },
+  {
+    type: "image",
+    src: "images/projects/web-server-configuration.png",
+    alt: "Web server configuration for the university website",
+    caption: "Web Server Configuration",
+  },
+  {
+    type: "image",
+    src: "images/projects/network-connectivity.png",
+    alt: "Inter-campus network connectivity and packet transmission testing",
+    caption: "Network Connectivity Testing",
+  },
+] as const;
 
 const rawProjects: Project[] = [
   {
@@ -155,25 +183,17 @@ const rawProjects: Project[] = [
     priority: 2,
     startDate: "2024-11-05",
     endDate: "2025-01-30",
-
     title: "YOLOv8n-Based Waste Detection & Autonomous Collection System",
-
     summary:
-  "Fine-tuned a YOLOv8n model to detect five waste categories, then applied my AI/ML expertise to support plastic detection in an autonomous waste collection robot.",
-
-description:
-  "Developed and fine-tuned a YOLOv8n model to detect five waste categories: Plastic, Paper, Metal, Glass, and Contamination. Trained and evaluated the model on approximately 4,959 images, achieving 89.6% precision and 81.3% mAP@50.\n\n" +
-
-  "Later, from February 6 to September 15, 2026, I collaborated as an AI/ML consultant on an Autonomous Plastic Bottle Collector developed by my campus mate, Niaz Morshed Razon. I contributed to developing and training the plastic detection model and provided technical guidance for integrating computer vision into the robot's waste collection workflow.\n\n" +
-
-  "This project demonstrates the practical application of computer vision in autonomous waste collection. Special thanks to Niaz Morshed Razon for developing the robotic system and collaborating on its implementation.",
-   
-  category: "ai-ml",
+      "Fine-tuned a YOLOv8n model to detect five waste categories, then applied my AI/ML expertise to support plastic detection in an autonomous waste collection robot.",
+    description:
+      "Developed and fine-tuned a YOLOv8n model to detect five waste categories: Plastic, Paper, Metal, Glass, and Contamination. Trained and evaluated the model on approximately 4,959 images, achieving 89.6% precision and 81.3% mAP@50.\n\n" +
+      "Later, from February 6 to September 15, 2026, I collaborated as an AI/ML consultant on an Autonomous Plastic Bottle Collector developed by my campus mate, Niaz Morshed Razon. I contributed to developing and training the plastic detection model and provided technical guidance for integrating computer vision into the robot's waste collection workflow.\n\n" +
+      "This project demonstrates the practical application of computer vision in autonomous waste collection. Special thanks to Niaz Morshed Razon for developing the robotic system and collaborating on its implementation.",
+    category: "ai-ml",
     tag: "Computer Vision",
-
     image: wasteDetectionMedia[5].src,
     media: [...wasteDetectionMedia],
-
     info: [
       {
         label: "Role",
@@ -196,7 +216,6 @@ description:
         value: "Niaz Morshed Razon",
       },
     ],
-
     stack: [
       "Python",
       "Ultralytics YOLOv8n",
@@ -207,9 +226,7 @@ description:
       "Matplotlib",
       "Kaggle",
     ],
-
     codeUrl: "https://github.com/imtridib/Fine-tunerd-yolov8n-waste-detection",
-
     liveUrl:
       "https://www.kaggle.com/code/imtridibchakraborty/waste-detection-using-yolov8n-final",
   },
@@ -240,50 +257,60 @@ description:
     liveUrl: "https://movie-recommendation-system-x7rl.onrender.com/",
   },
   {
-    id: "project-5",
+    id: "multi-campus-university-network",
     priority: 4,
-    startDate: "2024-10-05",
-    title: "Second AI automation project title",
-    description: TEXT,
-    summary: SUMMARY,
-    category: "ai-automation",
-    image: "/images/projects/project-5.png",
-    info: [{ label: "Role", value: "Automation Engineer" }],
-    stack: [
-      "🔗 n8n",
-      "🧩 API Orchestration",
-      "📬 Webhooks",
-      "☁️ Cloud Deployment",
-    ],
-    liveUrl: "#",
-    youtubeUrl: "#",
-  },
-  {
-    id: "project-6",
-    priority: 5,
-    startDate: "2024-02-12",
-    endDate: "2024-04-20",
-    title: "Third AI/ML project title",
-    description: TEXT,
-    summary: SUMMARY,
-    category: "ai-ml",
-    image: "/images/projects/project-6.png",
-    info: [{ label: "Role", value: "AI/ML Engineer" }],
-    stack: ["🐍 Python", "🗣️ NLP", "🤗 Hugging Face", "🎛️ Model Fine-Tuning"],
-    codeUrl: "#",
-  },
-  {
-    id: "project-7",
-    priority: 6,
-    endDate: "2025-03-18",
-    title: "Second other project title",
-    description: TEXT,
-    summary: SUMMARY,
+    startDate: "2023-09-17",
+    title: "Multi-Campus University Network Design & Configuration",
+    summary:
+      "Designed a seven-campus university network using Cisco Packet Tracer, implementing OSPF dynamic routing, centralized DHCP, DNS, and web server services.",
+    description:
+      "Designed and simulated an interconnected university network consisting of seven campuses, each connected through an individual Cisco router. Implemented OSPF dynamic routing to enable communication between campus networks and configured centralized DHCP services with DHCP relay using ip helper-address for automated IP allocation across remote campuses.\n\n" +
+      "Configured DNS services for domain name resolution and hosted a university website using a web server. Integrated Cisco routers, switches, wired and wireless devices, and tested end-to-end connectivity through Packet Tracer's PDU simulation.\n\n" +
+      "This project provided practical experience in network architecture design, IP addressing, routing protocols, server configuration, and troubleshooting.",
     category: "other",
-    image: "/images/projects/project-7.png",
-    info: [{ label: "Role", value: "Full-stack Developer" }],
-    stack: ["⚛️ React", "🟢 Node.js", "🐘 PostgreSQL"],
-    liveUrl: "#",
+    tag: "Networking & Infrastructure",
+    image: networkMedia[0].src,
+    media: [...networkMedia],
+    info: [
+      {
+        label: "Role",
+        value: "Network Design & Configuration",
+      },
+      {
+        label: "Network Architecture",
+        value: "Seven interconnected campuses | Seven routers",
+      },
+      {
+        label: "Routing Protocol",
+        value: "OSPF – Open Shortest Path First",
+      },
+      {
+        label: "Network Services",
+        value: "Centralized DHCP, DHCP Relay, DNS & Web Server",
+      },
+      {
+        label: "Simulation Tool",
+        value: "Cisco Packet Tracer",
+      },
+      {
+        label: "Course",
+        value: "CSE 405 – Computer Networks, East West University",
+      },
+    ],
+    stack: [
+      "Cisco Packet Tracer",
+      "OSPF",
+      "IP Addressing",
+      "Centralized DHCP",
+      "DHCP Relay",
+      "DNS",
+      "HTTP Web Server",
+      "Cisco Routers",
+      "Cisco 2960 Switches",
+      "Network Troubleshooting",
+    ],
+    codeUrl:
+      "https://github.com/imtridib/Multi-Campus-University-Network-Design-using-Cisco-Packet-Tracer",
   },
 ];
 
